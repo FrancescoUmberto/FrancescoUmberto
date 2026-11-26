@@ -44,6 +44,9 @@ My research focuses on **Smart Cities**, **Cyber-Physical Systems**, and **Robot
   
 ## 📄 Publications
 - Carolini, U.F., Loconte, D., Loseto, G., Scioscia, F. (2026). A Simulation-as-a-Service Engine for Urban Mobility Digital Twins. In: Hsu, YC., Systä, K., Ko, IY., Gramegna, F. (eds) The Inclusive Web: Realizing Safe, Accessible, Inclusive, and Sustainable Web Engineering. ICWE 2025. Communications in Computer and Information Science, vol 2735. Springer, Cham. https://doi.org/10.1007/978-3-032-11233-0_12
+- Carolini, U.F., Fasciano, C., Ieva, S., Scioscia, F., Ruta, M. (2026). From GTFS-Realtime Streams to Predictive Transit KPIs: A Lightweight Transformer Architecture. Presented at NetAI 2026.
+- Gramegna, F., Loconte, D., Carolini, U.F., De Feudis, F., Ruta, M. (2026). Reasoning-Enabled Semantic USD: A Neuro-Symbolic Pipeline for BIM Digital Twins. Presented at SWEET 2026.
+- Carolini, U.F., Ieva, S., Bilenchi, I., Gramegna, F., Pinto, A., Fasciano, C., Scioscia, F., Ruta, M. (2026). A Trustworthy Artificial Intelligence Approach for Satellite Systems Digital Twins. Presented at iCities 2026.
 
 ## 📫 Get in Touch
 - [LinkedIn](https://www.linkedin.com/in/umberto-francesco-carolini-58a355219/)
